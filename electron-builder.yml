@@ -5,8 +5,9 @@ directories:
   output: release
   buildResources: build
 files:
-  - dist/**/*
-  - dist-electron/**/*
+  - out/renderer/**/*
+  - out/main/**/*
+  - out/preload/**/*
 win:
   target:
     - target: nsis
@@ -21,4 +22,4 @@ nsis:
   shortcutName: 三角洲行动账号检测
 electronDist: node_modules/electron/dist
 extraMetadata:
-  main: dist-electron/main.js
+  main: out/main/main.js
